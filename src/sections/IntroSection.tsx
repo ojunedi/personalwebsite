@@ -1,8 +1,9 @@
 import FadeIn from '../components/shared/FadeIn'
+import AsciiPortrait from '../components/AsciiPortrait'
 
 export default function IntroSection() {
   return (
-    <section id="top" className="max-w-[860px] mx-auto pt-24 sm:pt-32 md:pt-40 pb-24 sm:pb-32">
+    <section id="top" className="relative max-w-[860px] mx-auto pt-24 sm:pt-32 md:pt-40 pb-24 sm:pb-32">
       <FadeIn y={20} duration={0.9}>
         <p
           className="font-mono-ui uppercase tracking-[0.22em] text-ink-mute mb-12 md:mb-16 flex items-center gap-3 text-label"
@@ -15,6 +16,8 @@ export default function IntroSection() {
         </p>
       </FadeIn>
 
+      <AsciiPortrait />
+
       <FadeIn delay={0.1} y={24} duration={1}>
         <h1
           className="font-serif leading-[1.02] tracking-[-0.02em] text-display"
@@ -25,7 +28,7 @@ export default function IntroSection() {
 
       <FadeIn delay={0.25} y={18} duration={1}>
         <p
-          className="mt-12 md:mt-16 max-w-[560px] font-serif text-ink-soft leading-[1.55] text-lede"
+          className="mt-12 md:mt-16 max-w-[560px] lg:max-w-[460px] font-serif text-ink-soft leading-[1.55] text-lede"
         >
         I recently graduated from the university of michigan where I double majored in
         mathematics and computer science
