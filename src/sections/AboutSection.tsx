@@ -4,7 +4,7 @@ const NOW = [
   { label: 'Role', value: 'Forward Deployed Engineer at Accenture' },
   { label: 'Based', value: 'Chicago, IL' },
   { label: 'Building', value: 'Agentic systems, ML tooling, internal infra' },
-  { label: 'Reading', value: 'The Count of Monte Cristo' },
+  { label: 'Reading', value: 'No Country For Old Men - Cormac McCarthy' },
 ]
 
 export default function AboutSection() {
