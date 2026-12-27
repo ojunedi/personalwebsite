@@ -1,11 +1,8 @@
 import type { ReactNode } from 'react'
 import FadeIn from '../components/shared/FadeIn'
-
-// What you're reading right now — add or remove a line per book.
-const READING = [
-  { title: 'The Road', author: 'Cormac McCarthy' },
-  { title: 'Anna Karenina', author: 'Leo Tolstoy' },
-]
+// Your "Currently Reading" shelf on Fable, pulled in at build time by
+// scripts/fetch-fable-reading.mjs. Update the shelf on Fable, not this file.
+import READING from '../data/reading.json'
 
 const NOW: { label: string; value: ReactNode }[] = [
   { label: 'Role', value: 'Forward Deployed Engineer at Accenture' },
