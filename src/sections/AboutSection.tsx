@@ -3,7 +3,8 @@ import FadeIn from '../components/shared/FadeIn'
 
 // What you're reading right now — add or remove a line per book.
 const READING = [
-  { title: 'Stoner', author: 'John Williams' },
+  { title: 'The Road', author: 'Cormac McCarthy' },
+  { title: 'Anna Karenina', author: 'Leo Tolstoy' },
 ]
 
 const NOW: { label: string; value: ReactNode }[] = [
