@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "fetch:reading": "node scripts/fetch-fable-reading.mjs",
+    "prebuild": "npm run fetch:reading",
+    "predev": "npm run fetch:reading"
   },
   "dependencies": {
     "framer-motion": "^12.38.0",

@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Rebuild daily so the "Reading" row picks up changes to your Fable shelf.
+  schedule:
+    - cron: '0 13 * * *' # 13:00 UTC = 7am Chicago (8am during daylight time)
 
 permissions:
   contents: read
