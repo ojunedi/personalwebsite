@@ -4,9 +4,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # Rebuild daily so the "Reading" row picks up changes to your Fable shelf.
+  # Rebuild twice a day so the "Reading" row picks up changes to your Fable shelf.
+  # GitHub runs schedules "best effort" and sometimes drops them, especially at
+  # the top of the hour, so these use odd minutes and two slots as a backup.
   schedule:
-    - cron: '0 13 * * *' # 13:00 UTC = 7am Chicago (8am during daylight time)
+    - cron: '37 12 * * *' # 12:37 UTC = 6:37am Chicago (7:37am during daylight time)
+    - cron: '37 0 * * *'  # 00:37 UTC = 6:37pm Chicago (7:37pm during daylight time)
 
 permissions:
   contents: read
