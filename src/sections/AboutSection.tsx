@@ -1,10 +1,24 @@
+import type { ReactNode } from 'react'
 import FadeIn from '../components/shared/FadeIn'
 
-const NOW = [
+// What you're reading right now — add or remove a line per book.
+const READING = [
+  { title: 'Stoner', author: 'John Williams' },
+]
+
+const NOW: { label: string; value: ReactNode }[] = [
   { label: 'Role', value: 'Forward Deployed Engineer at Accenture' },
   { label: 'Based', value: 'Chicago, IL' },
   { label: 'Building', value: 'Agentic systems, ML tooling, internal infra' },
-  { label: 'Reading', value: 'Stoner - John Williams' },
+  {
+    label: 'Reading',
+    value: READING.map((book) => (
+      <span key={book.title} className="block [&+&]:mt-1">
+        <span className="serif-italic">{book.title}</span>
+        {' '}<span className="text-ink-soft whitespace-nowrap">— {book.author}</span>
+      </span>
+    )),
+  },
 ]
 
 export default function AboutSection() {
